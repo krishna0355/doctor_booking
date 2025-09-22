@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Calendar, Video, Phone, User, Clock, CheckCircle, Heart, Shield } from 'lucide-react';
 
-constServicesPage = () => {
+const ServicesPage = () => {
   const consultationServices = [
     {
       title: "Initial Consultation",
